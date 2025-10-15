@@ -1,0 +1,236 @@
+@charset "utf-8";
+
+/* main_banner */
+.main_banner {
+    overflow: hidden;
+    margin-bottom: 60px;
+}
+
+.main_banner .swiper-slide {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    background: url(../img/mainVisual01.webp) no-repeat center/cover;
+    cursor: pointer;
+}
+
+.main_banner .swiper-slide.slide-1 {
+    background-image: url(../img/mainVisual01.webp);
+}
+
+.main_banner .swiper-slide.slide-2 {
+    background-image: url(../img/mainVisual02.webp);
+}
+
+.main_banner .swiper-slide.slide-3 {
+    background-image: url(../img/mainVisual03.webp);
+}
+
+.main_banner .swiper-slide.slide-4 {
+    background-image: url(../img/mainVisual04.webp);
+}
+
+.main_banner .swiper-slide.slide-5 {
+    background-image: url(../img/mainVisual05.webp);
+}
+
+.main_banner .swiper-slide .text_area {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+}
+
+.main_banner .swiper-slide .text_area .banner_date {
+    display: block;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.main_banner .swiper-slide .text_area .banner_title {
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.main_banner .swiper-slide .text_area .banner_text {
+    font-size: 14px;
+    line-height: 1.3;
+    margin-bottom: 50px;
+}
+
+.main_banner .swiper-slide .text_area .btn_event_more {
+    display: inline-block;
+    font-size: 14px;
+    color: #767676;
+    border-bottom: 1px solid #767676;
+}
+
+/* swiper-button custom */
+.swiper-button-next i,
+.swiper-button-prev i {
+    color: #999;
+    font-size: 40px;
+}
+.swiper-button-next i{
+    transform: translate(-40px, -100px);
+}
+
+.swiper-button-prev i {
+    transform: translate(40px, -100px);
+}
+
+.swiper-button-next i:hover,
+.swiper-button-prev i:hover {
+    color: #767676;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+    display: none;
+}
+
+/* best & new */
+.list_product {
+    overflow: hidden;
+}
+
+/* sec_tea_event */
+.sec_tea_event {
+    overflow: hidden;
+}
+.tea_grid {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.tea_grid .tea_img a {
+    display: inline-block;
+    height: 500px;
+}
+.tea_grid .tea_img a img {
+    height: 100%;
+}
+
+/* tea_swiper */
+.tea_swiper{
+    overflow: hidden;
+}
+.tea_swiper .swiper-slide {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+
+/* middle_banner */
+.middle_banner .inner {
+    display: flex;
+    gap: 20px;
+}
+.weekly_issue {
+    width: calc(100%/2);
+    height: 100%;
+}
+.weekly_issue .image_area {
+    cursor: pointer;
+    background: url(../img/weekly_issue.webp) no-repeat right/cover;
+    padding: 7%;
+}
+.weekly_issue .image_area h3 {
+    font-size: clamp(1rem,1.25vw,24px);
+    line-height: 1.4;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.weekly_issue .image_area div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.weekly_issue .image_area .banner_text {
+    font-size: clamp(12px,0.833vw,16px);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.weekly_issue .image_area .original_price {
+    display: inline-block;
+    font-size: 14px;
+    color: #767676;
+    text-decoration: line-through;
+}
+.weekly_issue .image_area .discount_rate{
+    display: inline-block;
+    font-size: clamp(1rem,1.25vw,24px);
+    font-weight: 700;
+    color: #FF5D62;
+}
+.weekly_issue .image_area .sale_price {
+    display: inline-block;
+    font-size: clamp(1rem,1.25vw,24px);
+    font-weight: 700;
+    color: #2d2d2d;
+}
+
+.osulloc_now {
+    width: calc(100%/2);
+    height: 100%;
+}
+.osulloc_now .image_area {
+    cursor: pointer;
+    background: url(../img/osulloc_now.webp) no-repeat center/cover;
+    padding: 10.5% 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.osulloc_now .image_area h3 {
+    font-size: clamp(1rem,1.25vw,24px);
+    line-height: 1.4;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+.osulloc_now .image_area .banner_text {
+    font-size: clamp(12px,0.833vw,16px);
+    font-weight: 500;
+}
+
+/* store */
+.store .store-swiper {
+    overflow: hidden;
+}
+.store .store-swiper figure {
+    aspect-ratio: 5/3;
+    overflow: hidden;
+}
+.store .store-swiper figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.store h4 {
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    padding: 24px 0;
+}
+.store .swiper-slide {
+    cursor: pointer;
+}
+
+/* brand story */
+.brand_story .inner div {
+    height: 65vh;
+    background: url(../img/main_bg.webp) no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.brand_story .inner h3 {
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 36px;
+}

@@ -1,0 +1,559 @@
+{
+    "product": [
+        {
+            "id": 1,
+            "name": "[보자기] 티 에디션 스페셜 9종 54입",
+            "price": 126000,
+            "discount": 22,
+            "image": "img/product/product1.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "best": true
+        },
+        {
+            "id": 2,
+            "name": "[보자기] 랑드샤 티 4종 세트",
+            "price": 49500,
+            "discount": 19,
+            "image": "img/product/product2.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "best": true
+        },
+        {
+            "id": 3,
+            "name": "[보자기] 마스터 블렌드 8종 32입",
+            "price": 74000,
+            "discount": 22,
+            "image": "img/product/product3.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "best": true,
+            "tags":"피라미드"
+        },
+        {
+            "id": 4,
+            "name": "[보자기] 프리미엄 티 컬렉션 10종",
+            "price": 42000,
+            "discount": 17,
+            "image": "img/product/product4.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "best": true
+        },
+        {
+            "id": 5,
+            "name": "[보자기] 티 에디션 스페셜 9종 54입 (민트)",
+            "price": 117000,
+            "discount": 20,
+            "image": "img/product/product5.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            }
+        },
+        {
+            "id": 6,
+            "name": "프리미엄 티 컬렉션 10종 40입",
+            "price": 32000,
+            "discount": 20,
+            "image": "img/product/product6.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "best": true,
+            "tags":"티백"
+        },
+        {
+            "id": 7,
+            "name": "프리미엄 말차",
+            "price": 23000,
+            "discount": 15,
+            "image": "img/product/product7.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "말차"
+            },
+            "best": true,
+            "tags":"파우더"
+        },
+        {
+            "id": 8,
+            "name": "마스터 블렌드 8종 32입",
+            "price": 64000,
+            "discount": 23,
+            "image": "img/product/product8.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "best": true
+        },
+        {
+            "id": 9,
+            "name": "[주문폭주!4차 재입고] 말차 리추얼 기프트",
+            "price": 46500,
+            "discount": 18,
+            "image": "img/product/product9.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "말차"
+            },
+            "best": true,
+            "tags":"파우더"
+        },
+        {
+            "id": 10,
+            "name": "프리미엄 티 컬렉션 9종 90입",
+            "price": 78000,
+            "discount": 24,
+            "image": "img/product/product10.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"티백"
+        },
+        {
+            "id": 11,
+            "name": "[상반기 재구매 1위] 차의 정원 9종 27입",
+            "price": 54000,
+            "discount": 17,
+            "image": "img/product/product11.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"피라미드"
+        },
+        {
+            "id": 12,
+            "name": "티 에디션 스페셜 9종 54입",
+            "price": 110000,
+            "discount": 25,
+            "image": "img/product/product12.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "best": true,
+            "tags":"피라미드"
+        },
+        {
+            "id": 13,
+            "name": "티 에디션 아일랜드 6종 18입",
+            "price": 36000,
+            "discount": 25,
+            "image": "img/product/product13.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"피라미드"
+        },
+        {
+            "id": 14,
+            "name": "티 에디션 헤리티지 9종 63입",
+            "price": 150000,
+            "discount": 20,
+            "image": "img/product/product14.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"피라미드"
+        },
+        {
+            "id": 15,
+            "name": "오설록 와플 티 4종 세트",
+            "price": 31500,
+            "discount": 16,
+            "image": "img/product/product15.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"피라미드"
+        },
+        {
+            "id": 16,
+            "name": "오설록 랑드샤 티 4종 세트",
+            "price": 39500,
+            "discount": 16,
+            "image": "img/product/product16.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            }
+        },
+        {
+            "id": 17,
+            "name": "세작 80g 잎차 선물세트",
+            "price": 43500,
+            "discount": 16,
+            "image": "img/product/product17.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"잎차"
+        },
+        {
+            "id": 18,
+            "name": "프리미엄 티 컬렉션 텀블러 세트",
+            "price": 47000,
+            "discount": 18,
+            "image": "img/product/product18.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"티백"
+        },
+        {
+            "id": 19,
+            "name": "제주영귤 잎차 티타임",
+            "price": 42000,
+            "discount": 17,
+            "image": "img/product/product19.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"잎차"
+        },
+        {
+            "id": 20,
+            "name": "동백 잎차 티타임",
+            "price": 42000,
+            "discount": 17,
+            "image": "img/product/product20.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"잎차"
+        },
+        {
+            "id": 21,
+            "name": "달빛 잎차 티타임",
+            "price": 42000,
+            "discount": 17,
+            "image": "img/product/product21.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"잎차"
+        },
+        {
+            "id": 22,
+            "name": "세작 잎차 티타임",
+            "price": 44000,
+            "discount": 17,
+            "image": "img/product/product22.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"잎차"
+        },
+        {
+            "id": 23,
+            "name": "오설록 베스트 텀블러 세트(달빛)",
+            "price": 59000,
+            "discount": 25,
+            "image": "img/product/product23.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            }
+        },
+        {
+            "id": 24,
+            "name": "오설록 베스트 텀블러 세트(동백)",
+            "price": 59000,
+            "discount": 25,
+            "image": "img/product/product24.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            }
+        },
+        {
+            "id": 25,
+            "name": "베스트 티백 세트 3종 60입",
+            "price": 34000,
+            "discount": 17,
+            "image": "img/product/product25.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "best": true,
+            "tags":"티백"
+        },
+        {
+            "id": 26,
+            "name": "마스터즈 세트 4종 160g",
+            "price": 230000,
+            "discount": 12,
+            "image": "img/product/product26.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"잎차"
+        },
+        {
+            "id": 27,
+            "name": "제주 말차 밀크티",
+            "price": 13000,
+            "discount": 15,
+            "image": "img/product/product27.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "말차"
+            },
+            "tags":"파우더"
+        },
+        {
+            "id": 28,
+            "name": "밀크티 3종 세트",
+            "price": 39000,
+            "image": "img/product/product28.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "밀크티"
+            },
+            "tags":"파우더"
+        },
+        {
+            "id": 29,
+            "name": "제주 말차 밀크티 2 SET",
+            "price": 26000,
+            "image": "img/product/product29.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "밀크티"
+            }
+        },
+        {
+            "id": 30,
+            "name": "얼그레이 밀크티",
+            "price": 13000,
+            "image": "img/product/product30.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "밀크티"
+            },
+            "tags":"파우더"
+        },
+        {
+            "id": 31,
+            "name": "프리미엄 말차 & 스프레드",
+            "price": 34000,
+            "image": "img/product/product31.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "말차"
+            }
+        },
+        {
+            "id": 32,
+            "name": "러블리 티 박스 4종 12입",
+            "price": 24000,
+            "image": "img/product/product32.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "티 세트"
+            },
+            "tags":"피라미드"
+        },
+        {
+            "id": 33,
+            "name": "[1+1] 제주 동백꽃 티 40입",
+            "price": 19000,
+            "discount": 50,
+            "image": "img/product/product33.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "블렌디드티"
+            },
+            "best": true,
+            "tags":"티백"
+        },
+        {
+            "id": 34,
+            "name": "무화과 쇼콜라 블랙티",
+            "price": 11000,
+            "discount": 20,
+            "image": "img/product/product34.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "블렌디드티"
+            },
+            "best": true,
+            "tags":"티백"
+        },
+        {
+            "id": 35,
+            "name": "무화과 애플 블랙티 20입",
+            "price": 27000,
+            "discount": 20,
+            "image": "img/product/product35.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "블렌디드티"
+            },
+            "tea": true
+        },
+        {
+            "id": 36,
+            "name": "삼다연 제주영귤 20입",
+            "price": 27000,
+            "discount": 20,
+            "image": "img/product/product36.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "블렌디드티"
+            },
+            "tea": true
+        },
+        {
+            "id": 37,
+            "name": "달빛걷기 20입",
+            "price": 27000,
+            "discount": 20,
+            "image": "img/product/product37.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "블렌디드티"
+            },
+            "tea": true,
+            "tags":"피라미드"
+        },
+        {
+            "id": 38,
+            "name": "피치파파야 블랙티 20입",
+            "price": 27000,
+            "discount": 20,
+            "image": "img/product/product38.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "발효차/홍차"
+            },
+            "tea": true,
+            "tags":"피라미드"
+        },
+        {
+            "id": 39,
+            "name": "제주화산암차 20입",
+            "price": 27000,
+            "discount": 20,
+            "image": "img/product/product39.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "발효차/홍차"
+            },
+            "tea": true
+        },
+        {
+            "id": 40,
+            "name": "동백이 피는 곶자왈 20입",
+            "price": 27000,
+            "discount": 20,
+            "image": "img/product/product40.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "블렌디드티"
+            },
+            "tea": true
+        },
+        {
+            "id": 41,
+            "name": "세작 20입",
+            "price": 30000,
+            "discount": 20,
+            "image": "img/product/product41.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "녹차"
+            },
+            "tea": true,
+            "tags":"피라미드"
+        },
+        {
+            "id": 42,
+            "name": "귤꽃향을 품은 우잣담 20입",
+            "price": 27000,
+            "discount": 20,
+            "image": "img/product/product42.webp",
+            "categories": {
+                "main": "티 제품",
+                "sub": "블렌디드티"
+            },
+            "tea": true
+        },
+        {
+            "id": 43,
+            "name": "말차 비스코티 칩 100g",
+            "price": 14000,
+            "image": "img/product/product43.webp",
+            "categories": {
+                "main": "티푸드",
+                "sub": "과자/초콜릿"
+            }
+        },
+        {
+            "id": 44,
+            "name": "그린티 랑드샤",
+            "price": 14000,
+            "discount": 15,
+            "image": "img/product/product44.webp",
+            "categories": {
+                "main": "티푸드",
+                "sub": "과자/초콜릿"
+            }
+        },
+        {
+            "id": 45,
+            "name": "제주섬 녹차 초콜릿바",
+            "price": 11000,
+            "image": "img/product/product45.webp",
+            "categories": {
+                "main": "티푸드",
+                "sub": "과자/초콜릿"
+            }
+        },
+        {
+            "id": 46,
+            "name": "프리미엄 녹차와플",
+            "price": 6000,
+            "image": "img/product/product46.webp",
+            "categories": {
+                "main": "티푸드",
+                "sub": "과자/초콜릿"
+            }
+        },
+        {
+            "id": 47,
+            "name": "그린티 딸기 랑드샤",
+            "price": 14000,
+            "image": "img/product/product47.webp",
+            "categories": {
+                "main": "티푸드",
+                "sub": "과자/초콜릿"
+            }
+        }
+    ]
+}
